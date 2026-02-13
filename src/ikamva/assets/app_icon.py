@@ -1,0 +1,7 @@
+"""
+iKamva Assessment Suite icon data.
+A simple icon for the application.
+"""
+
+# Base64 encoded PNG icon (16x16 pixels, simple design)
+ICON_DATA = 'iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH1QEHDBUjYks5UwAAAB10RVh0Q29tbWVudABDcmVhdGVkIHdpdGggVGhlIEdJTVDvZCVuAAAAfklEQVQ4y2P4//8/AyUYwcDAwMDIyMjA8P//f4ghDAwMDL9//2ZgYGBg+PfvH4pCJiYmBgYGBoZ///4xMDMzYygGKWRkZGT4+/cvAzMzM4YBIIUgA/7+/cvAzs7OwM7OzsDBwYGhGGbD379/GZiZmRn+///P8O/fPwZmZmYGAPwEJH9LaQu+AAAAAElFTkSuQmCC' 

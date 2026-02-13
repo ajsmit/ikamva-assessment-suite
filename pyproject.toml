@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ikamva-assessment-suite"
+version = "1.0.0"
+description = "Desktop app for processing iKamva assessment submissions and emailing feedback"
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.9"
+authors = [
+  { name = "UWC Faculty Tools" }
+]
+keywords = ["education", "assessment", "ikamva", "uwc"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Education",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Environment :: X11 Applications :: Qt",
+  "Topic :: Education"
+]
+dependencies = [
+  "PyQt5>=5.15.0",
+  "Pillow>=9.0.0"
+]
+
+[project.scripts]
+ikamva = "ikamva.app:main"
+ikamva-assessment-suite = "ikamva.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ikamva = ["assets/*.png", "assets/*.plist", "docs/*.md"]

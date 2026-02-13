@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# Runtime output
+logs/
+*.log
+
+# IDE
+.vscode/
+
+# Claude / agent tooling
+.claude/
+
+# Local archives (legacy scripts, logs)
+archive/
+
+# Workspace files
+*.code-workspace
