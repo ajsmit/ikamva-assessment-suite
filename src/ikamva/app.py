@@ -395,7 +395,7 @@ class SettingsDialog(QDialog):
         self.smtp_port = QLineEdit(str(Settings.SMTP_PORT))
         self.smtp_port.setReadOnly(True)  # Lock to Gmail port
         self.smtp_user = QLineEdit(Settings.SMTP_USER)
-        self.smtp_user.setPlaceholderText('your.name@uwc.ac.za')
+        self.smtp_user.setPlaceholderText('your.name@uwc.ac.za or your.name@myuwc.ac.za')
         
         # Setup password field with auto space removal
         self.smtp_pass = QLineEdit(Settings.SMTP_PASS)
@@ -421,7 +421,9 @@ class SettingsDialog(QDialog):
         # Add Gmail setup instructions
         instructions = QLabel(
             '<b>Important Gmail Setup Instructions:</b><br><br>'
-            '1. You must use your UWC Gmail account (@uwc.ac.za)<br>'
+            '1. You can use either UWC Gmail account format:<br>'
+            '   - <code>your.name@uwc.ac.za</code>, or<br>'
+            '   - <code>your.name@myuwc.ac.za</code><br>'
             '2. You need to generate an App Password:<br>'
             '   a. Go to <a href="https://myaccount.google.com/security">Google Account Security</a><br>'
             '   b. Under "2-Step Verification", find "App passwords"<br>'
@@ -460,11 +462,11 @@ class SettingsDialog(QDialog):
             
             # Validate email format
             email = self.smtp_user.text().strip()
-            if not email.endswith('@uwc.ac.za'):
+            if not (email.endswith('@uwc.ac.za') or email.endswith('@myuwc.ac.za')):
                 QMessageBox.critical(
                     self,
                     'Invalid Email',
-                    'Please enter your UWC email address (@uwc.ac.za)'
+                    'Please enter your UWC email address (@uwc.ac.za or @myuwc.ac.za)'
                 )
                 return
                 

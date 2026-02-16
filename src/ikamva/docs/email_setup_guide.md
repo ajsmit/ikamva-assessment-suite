@@ -2,7 +2,7 @@
 
 ## UWC Gmail Account Configuration
 
-If you're using your UWC Gmail account (e.g., username@uwc.ac.za), follow these steps to configure the email settings:
+If you're using your UWC Gmail account, follow these steps to configure the email settings. You can use either the `@uwc.ac.za` or `@myuwc.ac.za` email format.
 
 ### 1. Email Settings in the Application
 
@@ -10,7 +10,10 @@ Use these exact settings in the Settings → Email tab:
 
 - SMTP Server: `smtp.gmail.com`
 - Port: `587`
-- Username: Your full UWC email (e.g., `ajsmit@uwc.ac.za`)
+- Username: Your full UWC email in either format:
+  - `username@uwc.ac.za`, or
+  - `username@myuwc.ac.za`
+  - Example: `ajsmit@uwc.ac.za` or `ajsmit@myuwc.ac.za`
 - Use STARTTLS: ✓ (checked)
 
 ### 2. Generate an App Password (Required for 2FA Users)
